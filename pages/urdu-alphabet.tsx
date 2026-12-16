@@ -65,8 +65,8 @@ export default function UrduAlphabetPage() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Urdu Alphabet for Kids — All Letters with Sounds & Examples (حروفِ تہجی)"
-        description="A complete, parent-friendly guide to the Urdu alphabet: every letter with its name, sound, example word, dots and joining rule, plus letter families and a simple teaching plan."
+        title="Urdu Alphabet (Alif Bay Pay) for Kids — ا ب پ"
+        description="All Urdu alphabet letters (ا ب پ ت) for kids with names, sounds and example words, from alif to bari yay. Includes dots, joining rules and a simple teaching plan."
         ogUrl={`${SITE_URL}/urdu-alphabet`}
         keywords="Urdu alphabet, Urdu alphabet for kids, Urdu letters, حروف تہجی, Urdu alphabet chart, Urdu letters with pictures, how many letters in Urdu, Urdu letter sounds, Urdu qaida"
         structuredData={structuredData}

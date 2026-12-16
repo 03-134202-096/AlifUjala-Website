@@ -246,8 +246,8 @@ export default function EduVideosPage() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Educational Videos — Learn Urdu Alphabets Through Stories"
-        description="Animated Urdu alphabet story videos for kids, from alif to bari yay, with tips for parents on how to use them — plus the latest moral-story videos from the Alif Ujala YouTube channel."
+        title="Urdu Alphabet Videos for Kids — Alif to Bari Yay"
+        description="Animated Urdu alphabet videos for kids, one story for every letter from alif to bari yay, plus Urdu moral story videos and tips for parents."
         ogUrl="https://alifujala.ai/edu-videos"
         keywords="Urdu educational videos, Urdu alphabet videos, Urdu stories for kids, learn Urdu online, Urdu alphabet stories, اردو حروف تہجی"
         structuredData={videosStructuredData}

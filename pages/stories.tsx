@@ -62,8 +62,8 @@ export default function StoriesPage() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Urdu Stories for Kids — Fun Animated Stories with Morals"
-        description="Read beautiful Urdu stories for children! Animated picture stories in simple Urdu about lions, crows, rabbits and more. Free online Urdu storybooks (اردو کہانیاں) for kids."
+        title="Urdu Stories for Kids with Pictures (اردو کہانیاں)"
+        description="Free short Urdu stories for kids with pictures and morals: The Thirsty Crow, Rabbit and Tortoise and more, in easy Urdu text with narration. Urdu kahani for children."
         ogUrl="https://alifujala.ai/stories"
         keywords="Urdu stories for kids, Urdu kahani, Urdu storybook online, اردو کہانیاں, children Urdu stories, Urdu moral stories, animated Urdu stories"
         structuredData={storiesStructuredData}

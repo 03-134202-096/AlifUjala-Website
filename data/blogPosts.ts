@@ -3,6 +3,8 @@ import { newBlogPosts } from './blogArticles'
 export interface BlogPost {
   slug: string
   title: string
+  /** Shorter title for search results, when the article title is too long to show in full. */
+  seoTitle?: string
   titleUrdu: string
   excerpt: string
   date: string
@@ -18,6 +20,7 @@ export const blogPosts: BlogPost[] = [
   ...newBlogPosts,
   {
     slug: 'how-to-teach-urdu-alphabets-to-kids',
+    seoTitle: 'How to Teach Urdu Alphabets to Kids (Parent Guide)',
     title: 'How to Teach Urdu Alphabets to Kids: A Complete Guide for Parents & Teachers',
     titleUrdu: 'بچوں کو اردو حروف تہجی کیسے سکھائیں — والدین اور اساتذہ کے لیے مکمل رہنمائی',
     excerpt:

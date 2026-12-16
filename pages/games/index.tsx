@@ -66,7 +66,7 @@ export default function GamesIndex() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Urdu Games for Kids — Free Letter Games with Parent Guides"
+        title="Urdu Games for Kids — Free Online Alphabet Games"
         description="Free Urdu alphabet games for kids aged 3–10: pop, catch, sort and match Urdu letters. Every game explains what it teaches, how to play and how parents can help."
         ogUrl="https://alifujala.ai/games"
         keywords="Urdu games for kids, Urdu alphabet games, learn Urdu online free, Urdu arcade games"

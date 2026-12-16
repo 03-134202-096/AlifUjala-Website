@@ -11,7 +11,7 @@ export default function BlogIndex() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Blog — Urdu Learning Tips, Activities & Parenting Advice"
+        title="Urdu Teaching Tips for Parents & Teachers"
         description="Read expert articles on teaching Urdu to children, language learning tips, activity ideas, and cultural stories. Free resources for parents and teachers."
         ogUrl="https://alifujala.ai/blog"
         ogType="website"

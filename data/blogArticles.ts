@@ -8,6 +8,7 @@ import type { BlogPost } from './blogPosts'
 export const newBlogPosts: BlogPost[] = [
   {
     slug: 'teaching-urdu-letters-by-family',
+    seoTitle: 'Teaching Urdu Letters by Family (Shape-First Method)',
     title: 'Teaching Urdu Letters by Family: The Shape-First Method That Makes the Alphabet Click',
     titleUrdu: 'حروف کو خاندانوں میں سکھائیں — شکل سے پہچان تک',
     excerpt:
@@ -119,6 +120,7 @@ export const newBlogPosts: BlogPost[] = [
 
   {
     slug: 'nuqta-dots-in-urdu-letters',
+    seoTitle: 'Nuqta in Urdu Letters: Why the Dots Matter',
     title: 'Nuqtas Explained: Why Dots Matter So Much in Urdu (A Parent’s Guide)',
     titleUrdu: 'نقطے کیوں ضروری ہیں؟ والدین کے لیے آسان رہنمائی',
     excerpt:
@@ -198,6 +200,7 @@ export const newBlogPosts: BlogPost[] = [
 
   {
     slug: 'urdu-joining-letters-half-forms',
+    seoTitle: 'How Urdu Letters Join: Half Forms (آدھی اشکال)',
     title: 'How Urdu Letters Join: A Simple Guide to Half Forms (آدھی اشکال)',
     titleUrdu: 'حروف کیسے جڑتے ہیں؟ آدھی اشکال کی آسان رہنمائی',
     excerpt:
@@ -276,6 +279,7 @@ export const newBlogPosts: BlogPost[] = [
 
   {
     slug: 'urdu-bedtime-stories-reading-routine',
+    seoTitle: 'Urdu Bedtime Stories: A Simple Reading Routine',
     title: 'Building an Urdu Bedtime Story Routine (Even If Your Own Urdu Is Rusty)',
     titleUrdu: 'سونے سے پہلے اردو کہانی — ایک آسان معمول',
     excerpt:
@@ -364,6 +368,7 @@ export const newBlogPosts: BlogPost[] = [
 
   {
     slug: 'urdu-handwriting-tracing-tips',
+    seoTitle: 'Urdu Handwriting for Beginners: Tracing Tips',
     title: 'Urdu Handwriting for Beginners: Tracing, Pencil Grip and Writing Right to Left',
     titleUrdu: 'اردو لکھائی کی ابتدا — ٹریسنگ، پنسل پکڑنا اور دائیں سے بائیں',
     excerpt:
@@ -447,6 +452,7 @@ export const newBlogPosts: BlogPost[] = [
 
   {
     slug: 'teaching-urdu-to-children-abroad',
+    seoTitle: 'Teaching Urdu to Children Abroad: A Realistic Plan',
     title: 'Teaching Urdu to Children Growing Up Abroad: A Realistic Plan for Busy Families',
     titleUrdu: 'بیرونِ ملک بچوں کو اردو کیسے سکھائیں؟',
     excerpt:

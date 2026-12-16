@@ -404,8 +404,8 @@ export default function ActivityIndex() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Printable Urdu Worksheets & Activities for Kids — Trace, Write & Match"
-        description="Free printable Urdu worksheets for kids with live preview — generate and download Urdu letter tracing, writing and picture-matching practice sheets, plus interactive Urdu alphabet activities for home or school."
+        title="Printable Urdu Worksheets for Kids — Free Tracing"
+        description="Free printable Urdu worksheets for kids: download Urdu letter tracing, writing and picture-matching sheets as PDF for home or school, with a live preview."
         ogUrl="https://alifujala.ai/activity"
         keywords="Urdu activities for kids, printable Urdu worksheets, children worksheets, Urdu learning, match Urdu letters, Urdu alphabet activities, learn Urdu online free"
         structuredData={WORKSHEET_STRUCTURED_DATA}

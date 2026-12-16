@@ -104,7 +104,7 @@ const About: NextPage = () => {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="About Alif Ujala — Free Urdu Learning for Young Children"
+        title="About Alif Ujala — Free Urdu Learning for Kids"
         description="Who we are, why we built Alif Ujala, what you will find on the site and how we create our Urdu games, worksheets, stories and parent guides."
         ogUrl={`${SITE_URL}/about`}
         structuredData={structuredData}

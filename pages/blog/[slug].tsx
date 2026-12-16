@@ -48,7 +48,7 @@ export default function BlogPostPage({ post }: Props) {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title={post.title}
+        title={post.seoTitle || post.title}
         description={post.excerpt}
         ogUrl={`https://alifujala.ai/blog/${post.slug}`}
         ogImage={`https://alifujala.ai${post.coverImage}`}
