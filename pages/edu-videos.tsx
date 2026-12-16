@@ -46,16 +46,16 @@ type YTVideo = { id: string; title: string }
  * or wire it to the channel's RSS feed in getStaticProps.
  */
 const latestYouTubeVideos: YTVideo[] = [
+  { id: "Ozam5SPzOYM", title: "Sharing Is Caring | بانٹنے میں خوشی | Magical Forest Story for Kids" },
+  { id: "0hauea78NF4", title: "Teamwork Wins! | اتحاد میں برکت | Two Friends Clean Up & Solve a Puzzle" },
+  { id: "qacsa8cIHDI", title: "Little Lion's First Day of School | اسکول کا پہلا دن | Making New Friends" },
+  { id: "NCOESEUXQCo", title: "Khalid the Little Lion | ننھا شیر خالد | A Magical Forest Story for Kids" },
+  { id: "VBaG4c_hLFE", title: "Little Duckling | ننھا بطخ کا بچہ | Fun Kids Song & Story" },
   { id: "d7sqR9tudQY", title: "Quaid-e-Azam's Wise Advice | قائداعظم کی نصیحت | Castle Garden Story for Kids" },
   { id: "WL2XEaG89Gs", title: "The Little Duckling and the Squirrel | نئے دوست | Kindness & Friendship Story" },
   { id: "fAGJ7lGamhc", title: "The Tortoise and the Hare | کچھوا اور خرگوش | Moral Story for Kids" },
   { id: "n9aJ9SBSoOk", title: "Learning Car Story | Urdu Story" },
   { id: "QNd2jUwW7VY", title: "Playing Child Stories | Children Stories" },
-  { id: "swdAClO67VA", title: "Alif Ujala Urdu Qaida – Interactive Urdu Alphabet Learning for Kids" },
-  { id: "MkpfS7cABc4", title: "Chicken and Star | Stories" },
-  { id: "Gi-anywi6N4", title: "A Little Story | Alif Ujala" },
-  { id: "FoYCuJCnssI", title: "Chicken and Alien | Stories Generation" },
-  { id: "AiCgfxeZ8sI", title: "Squirrel Stories | Children Stories | Moral With Quaid-e-Azam" },
 ]
 
 function LatestVideoCard({ video, index }: { video: YTVideo; index: number }) {
@@ -246,8 +246,8 @@ export default function EduVideosPage() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Educational Videos — Learn Urdu Alphabets Through Stories"
-        description="Animated Urdu alphabet story videos for kids, from alif to bari yay, with tips for parents on how to use them — plus the latest moral-story videos from the Alif Ujala YouTube channel."
+        title="Urdu Alphabet Videos for Kids — Alif to Bari Yay"
+        description="Animated Urdu alphabet videos for kids, one story for every letter from alif to bari yay, plus Urdu moral story videos and tips for parents."
         ogUrl="https://alifujala.ai/edu-videos"
         keywords="Urdu educational videos, Urdu alphabet videos, Urdu stories for kids, learn Urdu online, Urdu alphabet stories, اردو حروف تہجی"
         structuredData={videosStructuredData}

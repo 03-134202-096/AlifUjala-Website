@@ -27,7 +27,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduHunter',
     name: 'Alphabet Hunter',
     urduName: 'حروف کا شکاری',
-    seoTitle: 'Alphabet Hunter — Pop the Right Urdu Letter (Free Game for Kids)',
+    seoTitle: 'Alphabet Hunter — Urdu Letter Game for Kids',
     description:
       'Bubbles carrying Urdu letters fall from the sky — pop the one that matches the target letter. A fast, free game that builds instant Urdu letter recognition for ages 4–9.',
     ages: '4–9',
@@ -59,7 +59,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduBasketCatch',
     name: 'Basket Catch',
     urduName: 'ٹوکری میں پکڑو',
-    seoTitle: 'Urdu Basket Catch — Catch the Falling Letters (Free Kids Game)',
+    seoTitle: 'Urdu Basket Catch — Free Letter Game for Kids',
     description:
       'Move the basket to catch the target Urdu letter and dodge the rest. A free arcade-style game for children that trains fast letter recognition and hand–eye coordination.',
     ages: '4–9',
@@ -90,7 +90,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'memoryMatch',
     name: 'Memory Match',
     urduName: 'یادداشت کا کھیل',
-    seoTitle: 'Urdu Letter Memory Match — Flip & Find the Pairs (Free Game)',
+    seoTitle: 'Urdu Memory Match Game — Flip & Find Letters',
     description:
       'A free Urdu alphabet memory game: flip the cards, remember where each letter is hiding and find all the pairs. Three difficulty levels for children aged 4–10.',
     ages: '4–10',
@@ -121,7 +121,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
   whackALetter: {
     slug: 'whackALetter',
     name: 'Whack-a-Letter',
-    seoTitle: 'Whack-a-Letter — Fast Urdu Letter Game for Kids (Free)',
+    seoTitle: 'Whack-a-Letter — Fast Urdu Letter Game',
     description:
       'Moles pop up holding Urdu letters — tap only the ones with the target letter before the 30-second timer runs out. A free, quick-fire Urdu letter recognition game.',
     ages: '4–8',
@@ -151,7 +151,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduBalloonPop',
     name: 'Balloon Pop',
     urduName: 'غبارے پھوڑو',
-    seoTitle: 'Urdu Balloon Pop — Pop the Correct Letter (Free Kids Game)',
+    seoTitle: 'Urdu Balloon Pop — Alphabet Game for Kids',
     description:
       'Colourful balloons float up carrying Urdu letters. Pop the ones with the target letter before 45 seconds run out — a gentle, free letter recognition game for young children.',
     ages: '3–7',
@@ -181,7 +181,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduTrainPuzzle',
     name: 'Alphabet Train',
     urduName: 'حروف کی ریل گاڑی',
-    seoTitle: 'Urdu Alphabet Train — Which Letter Comes Next? (Free Puzzle)',
+    seoTitle: 'Urdu Alphabet Train — Letter Order Puzzle',
     description:
       'Complete the Urdu alphabet train by choosing the letter that comes next in the sequence. A free puzzle that teaches the order of the Urdu letters (حروفِ تہجی).',
     ages: '5–10',
@@ -212,7 +212,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduGridFind',
     name: 'Grid Find',
     urduName: 'حرف ڈھونڈو',
-    seoTitle: 'Urdu Grid Find — Spot Every Matching Letter (Free Kids Game)',
+    seoTitle: 'Urdu Grid Find — Letter Search Game for Kids',
     description:
       'Scan a 4×4 grid and find every copy of the target Urdu letter before time runs out. A free visual-scanning game that prepares children to find letters inside words.',
     ages: '5–10',
@@ -242,7 +242,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'urduNuqtaSort',
     name: 'Nuqta Sorter',
     urduName: 'نقطے والے حروف',
-    seoTitle: 'Nuqta Sorter — Does This Urdu Letter Have Dots? (Free Game)',
+    seoTitle: 'Nuqta Sorter — Urdu Letters With Dots Game',
     description:
       'Sort Urdu letters into “has dots” and “no dots” before the timer ends. A free game that teaches nuqtas (نقطے), the small dots that tell Urdu letters apart.',
     ages: '4–9',
@@ -273,7 +273,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
   urduTileTap: {
     slug: 'urduTileTap',
     name: 'Tile Tap',
-    seoTitle: 'Urdu Tile Tap — Tap the Target Letter Tiles (Free Rhythm Game)',
+    seoTitle: 'Urdu Tile Tap — Letter Tiles Game for Kids',
     description:
       'Piano-style tiles carrying Urdu letters slide down the screen — tap the target letter before it reaches the bottom. A free 30-second game for confident letter learners.',
     ages: '6–10',
@@ -303,7 +303,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'alphabetMatch',
     name: 'Letter to Letter Match',
     urduName: 'حرف ملاؤ',
-    seoTitle: 'Urdu Letter to Letter Matching — Free Activity & Printable Worksheet',
+    seoTitle: 'Urdu Letter Matching Activity & Worksheet',
     description:
       'Match each Urdu letter to its twin by drawing a line between the two columns. Choose the letter range and number of pairs, play online, or download it as a free worksheet.',
     ages: '3–7',
@@ -335,7 +335,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'matching',
     name: 'Letter to Picture Match',
     urduName: 'حرف اور تصویر',
-    seoTitle: 'Urdu Letter to Picture Matching — Free Phonics Activity for Kids',
+    seoTitle: 'Urdu Letter to Picture Matching for Kids',
     description:
       'Match each Urdu letter to a picture whose name starts with it, such as ا for انار (pomegranate). A free phonics activity with a printable worksheet option.',
     ages: '4–8',
@@ -367,7 +367,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
     slug: 'adhiAshkalMatch',
     name: 'Half Letters Match',
     urduName: 'آدھی اشکال',
-    seoTitle: 'Urdu Half Letters (Adhi Ashkal) Matching — Free Activity',
+    seoTitle: 'Urdu Half Letters (Adhi Ashkal) Matching',
     description:
       'Match full Urdu letters with their half forms (آدھی اشکال), the shapes they take when joined inside a word. A free activity and printable worksheet for early readers.',
     ages: '5–10',
@@ -397,7 +397,7 @@ export const GAME_GUIDES: Record<string, GameGuideData> = {
   urduDottedMatch: {
     slug: 'urduDottedMatch',
     name: 'Dotted Letter Match',
-    seoTitle: 'Dotted Urdu Letter Match — Tracing Readiness Activity for Kids',
+    seoTitle: 'Dotted Urdu Letter Match for Tracing',
     description:
       'Match dotted Urdu letter outlines to their full forms. A free activity that builds shape recognition and prepares children for tracing and writing Urdu letters.',
     ages: '3–7',

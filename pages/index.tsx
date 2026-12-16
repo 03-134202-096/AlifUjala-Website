@@ -306,8 +306,8 @@ export default function Home() {
           />
           <div className="max-w-4xl mx-auto rounded-3xl overflow-hidden border-[3px] border-white/60 dark:border-white/10 shadow-candy-lg">
             <VideoEmbed
-              src="https://www.youtube.com/embed/HKTHE_jDd60?autoplay=1&mute=1&controls=1&rel=0"
-              title="Child Learning"
+              src="https://www.youtube.com/embed/_BTVTu85WfA?autoplay=1&mute=1&controls=1&rel=0&playsinline=1"
+              title="Collection of 40+ Urdu poems for kids"
             />
           </div>
         </div>

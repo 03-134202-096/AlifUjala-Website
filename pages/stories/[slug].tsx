@@ -99,7 +99,7 @@ export default function StoryPage({ slug }: Props) {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title={`${story.titleEn} (${story.titleUr}) — Urdu Story for Kids`}
+        title={`${story.titleEn} Story in Urdu (${story.titleUr})`}
         description={story.summary}
         ogUrl={pageUrl}
         ogImage={`${SITE_URL}${encodeURI(story.cover)}`}

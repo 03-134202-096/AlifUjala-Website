@@ -93,7 +93,7 @@ export default function OurAppPage() {
   return (
     <div className="kids-page-bg min-h-screen flex flex-col relative">
       <SEO
-        title="Our App — AlifUjala Mobile App for Learning Urdu"
+        title="Alif Ujala App — Learn Urdu on Android"
         description="Download the AlifUjala mobile app! Learn Urdu alphabets through interactive games, track progress, and enjoy voice support. Free on Google Play!"
         ogUrl="https://alifujala.ai/our-app"
         keywords="AlifUjala app, Urdu learning app, Urdu alphabet app for kids, learn Urdu mobile app"
